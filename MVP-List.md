@@ -12,10 +12,17 @@
 > * Users followed will appear on their follows list and are displayed on a sidebar.
 > * A Users follower count is shown on their landing page
 
-4. ### New account creation, login, and guest/demo login
+4. ### Subscribe to Users
+> * User can subscribe to their favorite content creators while logged-in
+> * If subscribed to a user ads will not be shown to that subscriber.
 
-5. ### New account creation, login, and guest/demo login
+5. ### Video On Demand Upload
+> * Logged in users can upload the VODS of their streaming sessions.
+> * Logged in users can change the title and description of their VODS
+> * Logged in users will be able to delete their VODS
 
-6. ### New account creation, login, and guest/demo login
+6. ### Video Filtering and Search
+> * Visitors to the site may filter channels, categories, and past videos
+
 
 7. ### Production README 

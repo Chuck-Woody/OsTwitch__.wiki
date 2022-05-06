@@ -4,7 +4,7 @@ Welcome to the OsTwitch wiki!
 
 [OsTwitch]() (Coming Soon!)
 
-* [MVP List](https://github.com/Chuck-Woody/OsTwitch/wiki/Home/mvp-list)
+* [MVP List](https://github.com/Chuck-Woody/OsTwitch/wiki/MVP-List)
 * [Database Schema]()
 * [Sample State]()
 * [Frontend Routes and Components]()

@@ -1,8 +1,13 @@
 1. ### Hosting on Heroku (05/13/2022)
 
-2. ### New account creation, login, and guest/demo login
+2. ### User Authentication
 
-3. ### New account creation, login, and guest/demo login
+> * Users can create an OsTwitch account
+> * Users can sign-in and out of their OsTwitch account (chatting, following, subscribing, friending are unavailable while logged out.)
+
+3. ### Follow Users
+
+> * Users when logged in can follow other users
 
 4. ### New account creation, login, and guest/demo login
 

@@ -4,9 +4,9 @@ Welcome to the OsTwitch wiki!
 
 [OsTwitch]() (Coming Soon!)
 
-* [MVP List](youtube.com)
-* [Database Schema](youtube.com)
-* [Sample State](youtube.com)
-* [Frontend Routes and Components](youtube.com)
-* [Backend Routes](youtube.com)
+* [MVP List](https://github.com/Chuck-Woody/OsTwitch/wiki/Home/mvp-list)
+* [Database Schema]()
+* [Sample State]()
+* [Frontend Routes and Components]()
+* [Backend Routes]()
 

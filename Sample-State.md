@@ -21,7 +21,7 @@
            userId: 2,
            chirpId: 1
         }
-    }
+    },
  Followers: {
         1: {
            id: 1, 

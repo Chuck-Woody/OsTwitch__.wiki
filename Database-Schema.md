@@ -14,8 +14,10 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many chirps`
-+ `has_many likes`
++ `has_many followers`
++ `has_many follows`
++ `has_many subscribers`
++ `has_many subscriptions`
   
 ## `chirps`
 | column name          | data type | details                        |

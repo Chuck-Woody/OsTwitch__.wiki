@@ -18,19 +18,23 @@
 + `has_many follows`
 + `has_many subscribers`
 + `has_many subscriptions`
++ `has_many vods`
   
-## `chirps`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+## `VODS`
+| **column name** | **data type** | **details**                  |
+|-----------------|---------------|------------------------------|
+| id              | integer       | not null, primary key        |
+| title           | string        | not_null                     |
+| description     | string        | not null,                    |
+| views           | integer       | not null                     |
+| created_at      | dateTime      | not null                     |
+| updated_at      | dateTime      | not null                     |
+| user_id         | integer       | not null,indexed,foreign key |
 
-+ `author_id` references `users`
-+ index on `author_id`
-+ `belongs_to author`
++ `user_id` references `users`
++ index on `user_id`
++ `belongs_to user`
+
   
 ## `followers`
 | **column name** | **data type** | **details**                   |

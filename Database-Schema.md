@@ -32,18 +32,18 @@
 + index on `author_id`
 + `belongs_to author`
   
-## `likes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+## `follower`
+| **column name** | **data type** | **details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | not null, primary key         |
+| user_id         | integer       | not null,indexed,foreign key  |
+| follower_id     | integer       | not null,indexed, foreign key |
+| created_at      | dateTime      | not null                      |
+| updated_at      | dateTime      | not null                      |
 
 + `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
++ `follower_id` references `users`
++ index on `[:follower_id, :user_id], unique: true`
 + `belongs_to chirp`
 + `belongs_to user`
 

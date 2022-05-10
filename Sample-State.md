@@ -18,15 +18,13 @@
     Subscribers: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+       
         }
     },
  Followers: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+       
         }
     }
   },

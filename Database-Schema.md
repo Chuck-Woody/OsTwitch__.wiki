@@ -32,7 +32,7 @@
 + index on `author_id`
 + `belongs_to author`
   
-## `follower`
+## `followers`
 | **column name** | **data type** | **details**                   |
 |-----------------|---------------|-------------------------------|
 | id              | integer       | not null, primary key         |
@@ -43,8 +43,21 @@
 
 + `user_id` references `users`  
 + `follower_id` references `users`
-+ index on `[:follower_id, :user_id], unique: true`
-+ `belongs_to chirp`
++ index on `[:follower_id, :user_id]`
 + `belongs_to user`
++ `has_many followed_users`
 
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
+## `subscribers`
+| **column name** | **data type** | **details**                   |
+|-----------------|---------------|-------------------------------|
+| id              | integer       | not null, primary key         |
+| user_id         | integer       | not null,indexed,foreign key  |
+| subscriber_id   | integer       | not null,indexed, foreign key |
+| created_at      | dateTime      | not null                      |
+| updated_at      | dateTime      | not null                      |
+
++ `user_id` references `users`  
++ `subscriber_id` references `users`
++ index on `[:subscriber_id, :user_id]`
++ `belongs_to user`
++ `has_many subscribed_users`

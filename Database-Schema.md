@@ -8,7 +8,8 @@
 | email           | string    | not null,indexed,unique  |
 | session_token   | string    | not null, indexed,unique |
 | password_digest | string    | not null                 |
-| created_at      | dateTime  | not null                 |
+| category        | string    | not null                 |
+| updated_at      | dateTime  | not null                 |
 | updated_at      | dateTime  | not null                 |
 
 + index on `username, unique: true`

@@ -8,5 +8,5 @@ Welcome to the OsTwitch wiki!
 * [Database Schema](https://github.com/Chuck-Woody/OsTwitch/wiki/Database-Schema)
 * [Sample State](https://github.com/Chuck-Woody/OsTwitch/wiki/Sample-State)
 * [Frontend Routes and Components]()
-* [Backend Routes]()
+* [Backend Routes](https://github.com/Chuck-Woody/OsTwitch/wiki/Backend-Routes)
 
